@@ -1,0 +1,7 @@
+Requirements 
+
+Python 3.8+
+pandas
+numpy
+Power BI Desktop (latest version)
+Dataset: Amazon Sales Data (CSV format from Kaggle)
